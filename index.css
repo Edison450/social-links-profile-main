@@ -1,0 +1,153 @@
+/*
+--------- TYPOGRAPGHY-------
+
+font-family
+Inter
+
+font-size
+12 px / 20px
+
+FONT WEIGHTS
+400 / 600 / 700
+
+LETTER SPACING
+0 / -2px
+
+------------COLOR-----------
+- Green: hsl(75, 94%, 57%)
+
+- White: hsl(0, 0%, 100%)
+
+- Grey 700: hsl(0, 0%, 20%)
+- Grey 800: hsl(0, 0%, 12%)
+- Grey 900: hsl(0, 0%, 8%)
+
+---------- BORDER RADIUS ----------
+
+4px / 8px / 20px
+
+---------- SPACING SYSTEM ----------
+
+5px / 10px / 15px / 20px / 25px / 30px 
+
+
+---------- LAYOUT ----------
+The designs were created to the following widths:
+
+- Mobile: 375px
+- Desktop: 1440px
+*/
+
+
+:root{
+    --text-paragrapgh: 1.2rem;
+    --text-base: 2rem;
+    --white: #ffffff;
+    --green: #c8f52e;
+    --grey1: #333333;
+    --grey2: #1f1f1f;
+    --grey3: #141414;
+    --font-family: 'inter', sans-serif;
+}
+
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0
+}
+
+
+
+
+html{
+    font-size: 62.5%;
+}
+
+body {
+    font-family: var(--font-family);
+    font-weight: 600;
+    
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 90%;
+    background-color: var(--grey3);
+}
+
+/* ----------components--------- */
+.btn{
+    background-color: var(--grey1);
+    border: var(--grey3);
+    border-radius: 4px;
+    width: 100%;
+    padding: 1.0rem 8rem;
+    box-shadow: 0rem 0.3rem 0.5rem 0px var(--grey3);
+}
+
+.btn:hover{
+    color: var(--green);
+    transform: scale(1.05, 1.05);
+}
+
+.card{
+    position: absolute;
+    width: 30rem;
+    height: 50rem;
+    background-color: var(--grey2);
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+.profile-picture{
+    display: flex;
+    justify-items: center;
+    align-self: center;
+    margin: 2.5rem auto;
+    width: 7.0rem;
+    border-radius: 7.0rem;
+}
+
+h1{
+    color:var(--white);
+    font-size: var(--text-base);
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.5px;
+}
+
+p{
+    color: var(--green);
+    text-align: center;
+    margin-bottom: 3.0rem;
+    font-size: var(--text-paragrapgh);
+}
+
+.Front-end{
+    color: var(--white);
+}
+
+a{
+    display: flex;
+    text-decoration: none;
+    font-size: var(--text-paragrapgh);
+    color: var(--white);
+    text-align: center;
+    justify-content: space-around;
+    flex-direction: column;
+    margin-bottom: 1.5rem;
+}
+
+ul{
+    list-style: none;
+}
+
